@@ -2059,5 +2059,13 @@
       "FX313TA/A"
     ],
     "newly_unavailable": []
+  },
+  {
+    "time": "2026-11-28T19:45:39.500306",
+    "type": "buyable_change",
+    "newly_available": [
+      "FDHJ4TA/A"
+    ],
+    "newly_unavailable": []
   }
 ]
