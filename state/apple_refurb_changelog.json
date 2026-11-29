@@ -2083,5 +2083,13 @@
       "FDHJ4TA/A"
     ],
     "newly_unavailable": []
+  },
+  {
+    "time": "2026-11-29T13:45:22.060524",
+    "type": "buyable_change",
+    "newly_available": [
+      "G1DH0TA/A"
+    ],
+    "newly_unavailable": []
   }
 ]
