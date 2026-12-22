@@ -9,7 +9,6 @@
   "FX2F3TA/A": true,
   "FX2V3TA/A": true,
   "FHFA4TA/A": true,
-  "FHFG4TA/A": true,
   "FGE94TA/A": true,
   "G1E71TA/A": true,
   "G1K35TA/A": true,
@@ -19,7 +18,6 @@
   "FGEE4TA/A": true,
   "FX2U3TA/A": true,
   "FX313TA/A": true,
-  "G1LT0TA/A": true,
   "FHFH4TA/A": true,
   "FX2X3TA/A": true,
   "FHFE4TA/A": true,
@@ -63,6 +61,5 @@
   "G1H80TA/A": true,
   "G1MZ1TA/A": true,
   "FX2W3TA/A": true,
-  "FX2T3TA/A": true,
-  "FDVC4TA/A": false
+  "FX2T3TA/A": true
 }
