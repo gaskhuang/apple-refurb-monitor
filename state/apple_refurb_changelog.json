@@ -2115,5 +2115,13 @@
       "FDVC4TA/A"
     ],
     "newly_unavailable": []
+  },
+  {
+    "time": "2026-12-24T15:56:27.140985",
+    "type": "buyable_change",
+    "newly_available": [
+      "FDVT4TA/A"
+    ],
+    "newly_unavailable": []
   }
 ]
